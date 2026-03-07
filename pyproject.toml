@@ -1,0 +1,24 @@
+[project]
+name = "qlink"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "qiskit>=2.3.0",
+    "tensorcircuit>=0.12.0",
+    "torch>=2.10.0",
+]
+
+[tool.maturin]
+module-name = "qlink._core"
+python-packages = ["qlink"]
+python-source = "src"
+
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "src/**/*.rs" }, { file = "Cargo.toml" }, { file = "Cargo.lock" }]
+
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
