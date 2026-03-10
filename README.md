@@ -67,7 +67,7 @@ https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_1
 ### Step 1
 ```bash
 # first to clone this repo and synchronize all the necessary package
-git clone
+git clone https://github.com/AARC-lab/DCAS_2026_QLINK.git
 cd QLINK
 uv venv --python 3.12
 source .venv/bin/activate
